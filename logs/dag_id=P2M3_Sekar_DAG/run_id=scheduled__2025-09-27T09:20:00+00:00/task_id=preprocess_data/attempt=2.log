@@ -1,0 +1,40 @@
+[2025-09-29T08:59:35.901+0000] {taskinstance.py:1171} INFO - Dependencies all met for <TaskInstance: P2M3_Sekar_DAG.preprocess_data scheduled__2025-09-27T09:20:00+00:00 [queued]>
+[2025-09-29T08:59:35.905+0000] {taskinstance.py:1171} INFO - Dependencies all met for <TaskInstance: P2M3_Sekar_DAG.preprocess_data scheduled__2025-09-27T09:20:00+00:00 [queued]>
+[2025-09-29T08:59:35.905+0000] {taskinstance.py:1368} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-29T08:59:35.905+0000] {taskinstance.py:1369} INFO - Starting attempt 2 of 2
+[2025-09-29T08:59:35.905+0000] {taskinstance.py:1370} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-29T08:59:35.911+0000] {taskinstance.py:1389} INFO - Executing <Task(_PythonDecoratedOperator): preprocess_data> on 2025-09-27 09:20:00+00:00
+[2025-09-29T08:59:35.914+0000] {standard_task_runner.py:52} INFO - Started process 289 to run task
+[2025-09-29T08:59:35.916+0000] {standard_task_runner.py:79} INFO - Running: ['***', 'tasks', 'run', 'P2M3_Sekar_DAG', 'preprocess_data', 'scheduled__2025-09-27T09:20:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/P2M3_Sekar_DAG.py', '--cfg-path', '/tmp/tmpquuu3m3s', '--error-file', '/tmp/tmpufxyrr94']
+[2025-09-29T08:59:35.917+0000] {standard_task_runner.py:80} INFO - Job 7: Subtask preprocess_data
+[2025-09-29T08:59:35.957+0000] {task_command.py:371} INFO - Running <TaskInstance: P2M3_Sekar_DAG.preprocess_data scheduled__2025-09-27T09:20:00+00:00 [running]> on host 7c25218f0f4e
+[2025-09-29T08:59:35.993+0000] {taskinstance.py:1583} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=Sekar
+AIRFLOW_CTX_DAG_ID=P2M3_Sekar_DAG
+AIRFLOW_CTX_TASK_ID=preprocess_data
+AIRFLOW_CTX_EXECUTION_DATE=2025-09-27T09:20:00+00:00
+AIRFLOW_CTX_TRY_NUMBER=2
+AIRFLOW_CTX_DAG_RUN_ID=scheduled__2025-09-27T09:20:00+00:00
+[2025-09-29T08:59:36.011+0000] {taskinstance.py:1902} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/decorators/base.py", line 179, in execute
+    return_value = super().execute(context)
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/operators/python.py", line 171, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.7/site-packages/airflow/operators/python.py", line 189, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/P2M3_Sekar_DAG.py", line 114, in preprocess_data
+    df.drop_duplicates(subset=["EmployeeNumber"], inplace=True)
+  File "/home/airflow/.local/lib/python3.7/site-packages/pandas/util/_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "/home/airflow/.local/lib/python3.7/site-packages/pandas/core/frame.py", line 6063, in drop_duplicates
+    duplicated = self.duplicated(subset, keep=keep)
+  File "/home/airflow/.local/lib/python3.7/site-packages/pandas/core/frame.py", line 6197, in duplicated
+    raise KeyError(diff)
+KeyError: Index(['EmployeeNumber'], dtype='object')
+[2025-09-29T08:59:36.017+0000] {taskinstance.py:1412} INFO - Marking task as FAILED. dag_id=P2M3_Sekar_DAG, task_id=preprocess_data, execution_date=20250927T092000, start_date=20250929T085935, end_date=20250929T085936
+[2025-09-29T08:59:36.022+0000] {standard_task_runner.py:97} ERROR - Failed to execute job 7 for task preprocess_data (Index(['EmployeeNumber'], dtype='object'); 289)
+[2025-09-29T08:59:36.056+0000] {local_task_job.py:156} INFO - Task exited with return code 1
+[2025-09-29T08:59:36.079+0000] {local_task_job.py:279} INFO - 0 downstream tasks scheduled from follow-on schedule check

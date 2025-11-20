@@ -1,0 +1,47 @@
+===========================================
+PREFACE
+===========================================
+This program is aims to create tables and insert the dataset into a PostgreSQL database.
+
+
+===========================================
+URL DATASET
+===========================================
+Dataset URL: https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+
+===========================================
+Data Definition Language Syntax
+===========================================
+Defines the structure of the `tabel_m3`, specifying columns, data types, and constraints using `CREATE TABLE`.
+
+CREATE TABLE tabel_m3 (
+  "EmployeeNumber"    INTEGER PRIMARY KEY,
+  "Age"               INTEGER,
+  "Department"        VARCHAR(100),
+  "JobRole"           VARCHAR(100),
+  "JobLevel"          INTEGER,
+  "MonthlyIncome"     INTEGER,
+  "PercentSalaryHike" INTEGER,
+  "OverTime"          VARCHAR(10), 
+  "JobInvolvement"    INTEGER,
+  "JobSatisfaction"   INTEGER,
+  "WorkLifeBalance"   INTEGER,
+  "PerformanceRating" INTEGER
+);
+
+
+===========================================
+Data Manipulation Language Syntax
+===========================================
+Inserts data from a CSV file into the `tabel_m3` using `COPY`.
+
+COPY tabel_m3(
+  "EmployeeNumber","Age","Department","JobRole","JobLevel","MonthlyIncome",
+  "PercentSalaryHike","OverTime","JobInvolvement","JobSatisfaction",
+  "WorkLifeBalance","PerformanceRating"
+)
+FROM '/tmp/P2M3_Sekar_raw.csv'
+WITH (
+    FORMAT csv, 
+    HEADER true, 
+    DELIMITER ',');

@@ -1,0 +1,31 @@
+[2025-09-29T11:33:04.945+0000] {taskinstance.py:1171} INFO - Dependencies all met for <TaskInstance: P2M3_Sekar_DAG.preprocess_data manual__2025-09-29T11:33:01.764248+00:00 [queued]>
+[2025-09-29T11:33:04.948+0000] {taskinstance.py:1171} INFO - Dependencies all met for <TaskInstance: P2M3_Sekar_DAG.preprocess_data manual__2025-09-29T11:33:01.764248+00:00 [queued]>
+[2025-09-29T11:33:04.948+0000] {taskinstance.py:1368} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-29T11:33:04.949+0000] {taskinstance.py:1369} INFO - Starting attempt 1 of 2
+[2025-09-29T11:33:04.949+0000] {taskinstance.py:1370} INFO - 
+--------------------------------------------------------------------------------
+[2025-09-29T11:33:04.953+0000] {taskinstance.py:1389} INFO - Executing <Task(_PythonDecoratedOperator): preprocess_data> on 2025-09-29 11:33:01.764248+00:00
+[2025-09-29T11:33:04.956+0000] {standard_task_runner.py:52} INFO - Started process 242 to run task
+[2025-09-29T11:33:04.958+0000] {standard_task_runner.py:79} INFO - Running: ['***', 'tasks', 'run', 'P2M3_Sekar_DAG', 'preprocess_data', 'manual__2025-09-29T11:33:01.764248+00:00', '--job-id', '14', '--raw', '--subdir', 'DAGS_FOLDER/P2M3_Sekar_DAG.py', '--cfg-path', '/tmp/tmptkjc3wvk', '--error-file', '/tmp/tmp7q0d6jzg']
+[2025-09-29T11:33:04.959+0000] {standard_task_runner.py:80} INFO - Job 14: Subtask preprocess_data
+[2025-09-29T11:33:04.987+0000] {task_command.py:371} INFO - Running <TaskInstance: P2M3_Sekar_DAG.preprocess_data manual__2025-09-29T11:33:01.764248+00:00 [running]> on host 90504bc11360
+[2025-09-29T11:33:05.018+0000] {taskinstance.py:1583} INFO - Exporting the following env vars:
+AIRFLOW_CTX_DAG_OWNER=Sekar
+AIRFLOW_CTX_DAG_ID=P2M3_Sekar_DAG
+AIRFLOW_CTX_TASK_ID=preprocess_data
+AIRFLOW_CTX_EXECUTION_DATE=2025-09-29T11:33:01.764248+00:00
+AIRFLOW_CTX_TRY_NUMBER=1
+AIRFLOW_CTX_DAG_RUN_ID=manual__2025-09-29T11:33:01.764248+00:00
+[2025-09-29T11:33:05.037+0000] {logging_mixin.py:115} INFO -    employeenumber  age  ... worklifebalance performancerating
+0               1   41  ...               1                 3
+1               2   49  ...               3                 4
+2               4   37  ...               3                 3
+3               5   33  ...               3                 3
+4               7   27  ...               3                 3
+
+[5 rows x 12 columns]
+[2025-09-29T11:33:05.041+0000] {python.py:173} INFO - Done. Returned value was: None
+[2025-09-29T11:33:05.048+0000] {taskinstance.py:1412} INFO - Marking task as SUCCESS. dag_id=P2M3_Sekar_DAG, task_id=preprocess_data, execution_date=20250929T113301, start_date=20250929T113304, end_date=20250929T113305
+[2025-09-29T11:33:05.056+0000] {local_task_job.py:156} INFO - Task exited with return code 0
+[2025-09-29T11:33:05.075+0000] {local_task_job.py:279} INFO - 1 downstream tasks scheduled from follow-on schedule check

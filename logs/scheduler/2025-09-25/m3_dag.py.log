@@ -1,0 +1,11 @@
+[2025-09-25T08:09:39.378+0000] {processor.py:153} INFO - Started process (PID=201) to work on /opt/airflow/dags/m3_dag.py
+[2025-09-25T08:09:39.379+0000] {processor.py:640} INFO - Processing file /opt/airflow/dags/m3_dag.py for tasks to queue
+[2025-09-25T08:09:39.380+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:39.380+0000] {dagbag.py:508} INFO - Filling up the DagBag from /opt/airflow/dags/m3_dag.py
+[2025-09-25T08:09:40.022+0000] {processor.py:650} INFO - DAG(s) dict_keys(['etl_csv_files']) retrieved from /opt/airflow/dags/m3_dag.py
+[2025-09-25T08:09:40.071+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.071+0000] {manager.py:508} INFO - Created Permission View: can edit on DAG:etl_csv_files
+[2025-09-25T08:09:40.074+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.074+0000] {manager.py:508} INFO - Created Permission View: can read on DAG:etl_csv_files
+[2025-09-25T08:09:40.076+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.076+0000] {manager.py:508} INFO - Created Permission View: can delete on DAG:etl_csv_files
+[2025-09-25T08:09:40.077+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.076+0000] {dag.py:2429} INFO - Sync 1 DAGs
+[2025-09-25T08:09:40.080+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.080+0000] {dag.py:2448} INFO - Creating ORM DAG for etl_csv_files
+[2025-09-25T08:09:40.087+0000] {logging_mixin.py:115} INFO - [2025-09-25T08:09:40.087+0000] {dag.py:2981} INFO - Setting next_dagrun for etl_csv_files to 2025-09-24T00:00:00+00:00, run_after=2025-09-25T00:00:00+00:00
+[2025-09-25T08:09:40.099+0000] {processor.py:161} INFO - Processing /opt/airflow/dags/m3_dag.py took 0.726 seconds
